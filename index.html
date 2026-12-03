@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Особняк — дом A-frame с баней на дровах, Караганда</title>
+<meta name="description" content="Посуточная аренда дома A-frame в Караганде: баня на дровах внутри дома, горячий чан под открытым небом, закрытая территория с беседкой и мангалом.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Особняк — дом A-frame с баней на дровах в Караганде">
+<meta property="og:description" content="Свой дом на сутки: баня внутри, горячий чан, закрытая территория. До 6 гостей с ночёвкой.">
+<meta property="og:image" content="https://annapjat.github.io/n50-osobnyakkaragand-site/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#0e1311">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0e1311; --night-2:#161d1a; --night-3:#1f2824; --pine:#2c4a3d; --pine-l:#cfdcd4;
+  --glow:#f3c36b; --glow-2:#ffd98f; --snow:#f4f5f2; --line:#2a3530; --line-l:#dfe3df;
+  --text:#e9ece8; --muted:#a9b3ad; --ink:#121815; --ink-m:#4d5852;
+  --wa:#15803d; --wa-h:#116a32; --head:64px; --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Onest',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:var(--night);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-family:'Montserrat',sans-serif;font-weight:400;line-height:1.12;letter-spacing:.01em;text-wrap:balance}
+h2{font-size:clamp(28px,4.2vw,46px);text-transform:uppercase;letter-spacing:.06em;font-weight:300}
+h2 em{font-style:normal;color:var(--glow)}
+section{scroll-margin-top:calc(var(--head) + 30px)}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 'Montserrat',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--glow);margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.light .kicker{color:var(--pine)}
+.demo-bar{background:var(--glow);color:#1a1405;text-align:center;font:500 13px/1.3 'Onest',sans-serif;padding:6px 12px}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(14,19,17,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:var(--head)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand svg{width:30px;height:30px}
+.brand b{font:500 18px/1 'Montserrat',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.brand span{display:block;font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:4px}
+nav.menu{display:flex;gap:22px}
+nav.menu a{text-decoration:none;font-size:15px;color:var(--muted);transition:color .2s}
+nav.menu a:hover{color:var(--text)}
+.langs{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.langs button{background:none;border:0;padding:6px 10px;font-size:13px;color:var(--muted);min-height:34px}
+.langs button[aria-pressed=true]{background:var(--glow);color:#1a1405}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;text-decoration:none;font-weight:500;font-size:16px;border:0;transition:transform .25s var(--ease),background .2s,box-shadow .25s;will-change:transform}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-h)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--glow);color:var(--glow)}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{position:relative;padding:56px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(32px,4.3vw,56px);font-weight:300;text-transform:uppercase;letter-spacing:.03em}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:block;animation:up .9s var(--ease) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--glow)}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.city{font:500 14px/1 'Montserrat',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:34em;margin:22px 0 28px}
+.lead b{color:var(--text);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.price-chip{display:inline-flex;align-items:baseline;gap:8px;margin-bottom:22px;padding:8px 16px;border:1px solid rgba(243,195,107,.35);border-radius:99px;font-size:15px;color:var(--muted)}
+.price-chip b{font:500 20px/1 'Montserrat',sans-serif;color:var(--glow)}
+.trust{display:flex;flex-wrap:wrap;gap:26px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.trust a{text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.trust b{font:400 28px/1.1 'Montserrat',sans-serif;color:var(--text)}
+.trust b i{font-style:normal;color:var(--glow);font-size:22px}
+.trust span{font-size:14px;color:var(--muted)}
+.trust a:hover span{color:var(--glow)}
+.aframe{position:relative;width:100%;max-width:520px;margin-inline:auto;aspect-ratio:560/520}
+.aframe .ph{position:absolute;inset:0;clip-path:polygon(50% 0,100% 100%,0 100%);overflow:hidden}
+.aframe .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);animation:zoom 2.2s var(--ease) forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.aframe svg.led{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);overflow:visible}
+.led path{fill:none;stroke:var(--glow);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .4s var(--ease) forwards;filter:drop-shadow(0 0 6px rgba(255,207,120,.75))}
+@keyframes draw{to{stroke-dashoffset:0}}
+#sparks{position:absolute;left:0;right:0;bottom:0;height:100%;pointer-events:none;opacity:.9}
+.badge-fire{position:absolute;right:-6px;bottom:18%;background:var(--night-2);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.35;max-width:210px}
+.badge-fire b{display:block;color:var(--glow);font-weight:500}
+/* included */
+.sec{padding:96px 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.sec-head p{color:var(--muted);max-width:34em}
+.light{background:var(--snow);color:var(--ink)}
+.light .sec-head p,.light p.mut{color:var(--ink-m)}
+.light h2 em{color:var(--pine)}
+.feat{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--night-2);min-height:320px;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,12,0) 35%,rgba(10,14,12,.88) 100%);z-index:-1}
+.card:hover img{transform:scale(1.05)}
+.card .tx{position:absolute;left:0;right:0;bottom:0;padding:24px}
+.card h3{font-size:22px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;color:#fff}
+.card p{font-size:15.5px;color:#d5dbd6;line-height:1.5}
+.c-banya{grid-column:span 7;min-height:440px}
+.c-chan{grid-column:span 5;min-height:440px}
+.c-kamin{grid-column:span 4}
+.c-terr{grid-column:span 4}
+.c-sleep{grid-column:span 4}
+.list-plain{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.li{border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.li b{display:block;font-weight:500;margin-bottom:4px}
+.li span{color:var(--muted);font-size:15.5px}
+/* prices */
+.prices{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
+.plist{background:#fff;border-radius:24px;padding:10px 28px;border:1px solid var(--line-l)}
+.prow{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line-l)}
+.prow:last-child{border-bottom:0}
+.prow .nm{font-size:17px}
+.prow .nm small{display:block;color:var(--ink-m);font-size:14.5px;margin-top:2px}
+.prow .pr{font:500 22px/1.1 'Montserrat',sans-serif;white-space:nowrap;color:var(--ink)}
+.prow .pr.ask{font:500 15px/1.3 'Onest',sans-serif;color:var(--pine)}
+.terms{background:var(--night);color:var(--text);border-radius:24px;padding:28px}
+.terms h3{font-size:18px;text-transform:uppercase;letter-spacing:.12em;font-weight:500;color:var(--glow);margin-bottom:16px}
+.terms ul{list-style:none;display:grid;gap:14px}
+.terms li{display:flex;gap:12px;font-size:16px;color:var(--muted)}
+.terms li b{color:var(--text);font-weight:500}
+.terms li::before{content:"";flex:none;width:7px;height:7px;margin-top:10px;transform:rotate(45deg);background:var(--glow)}
+/* picker */
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--night-2)}
+.pk-l{padding:34px}
+.pk-r{padding:34px;background:var(--night-3);display:flex;flex-direction:column;gap:18px}
+.step{margin-bottom:26px}
+.step:last-child{margin-bottom:0}
+.step>label,.step>.lb{display:block;font:500 13px/1 'Montserrat',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--glow);margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{background:transparent;border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:46px;font-size:15.5px;color:var(--text);transition:all .2s}
+.seg button[aria-pressed=true]{background:var(--glow);border-color:var(--glow);color:#1a1405}
+input[type=date]{width:100%;min-height:50px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--night);color:var(--text);font:inherit;color-scheme:dark}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:22px}
+.stepper output{font:400 32px/1 'Montserrat',sans-serif;min-width:48px;text-align:center}
+.hint{font-size:14.5px;color:var(--muted);margin-top:10px}
+.sum small{display:block;color:var(--muted);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.sum b{display:block;font:300 clamp(36px,5vw,52px)/1.1 'Montserrat',sans-serif;color:var(--glow);margin-top:6px}
+.breakdown{list-style:none;display:grid;gap:6px;font-size:15.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.breakdown li{display:flex;justify-content:space-between;gap:12px}
+.msg{background:var(--night);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--muted);white-space:pre-line}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px}
+.gal button{border:0;padding:0;border-radius:16px;overflow:hidden;background:var(--night-2);position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal button:hover img{transform:scale(1.06)}
+.g-tall{grid-row:span 2}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(14,19,17,.75);color:#fff;font-size:13.5px;padding:4px 10px;border-radius:99px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:92vh;margin:auto}
+dialog.lb::backdrop{background:rgba(5,8,7,.9)}
+dialog.lb img{max-height:86vh;width:auto;margin:auto;border-radius:12px}
+dialog.lb .x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.4);color:#fff;font-size:24px}
+/* steps */
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.how li{list-style:none;border-top:1px solid var(--ink);padding-top:20px;counter-increment:s}
+.how li::before{content:"0" counter(s);display:block;font:300 40px/1 'Montserrat',sans-serif;color:var(--pine);margin-bottom:14px}
+.how b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}
+.how span{color:var(--ink-m);font-size:16px}
+/* reviews */
+.rev{display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;border:1px solid var(--line);border-radius:28px;padding:40px;background:radial-gradient(120% 140% at 0% 0%,rgba(243,195,107,.1),transparent 55%),var(--night-2)}
+.rev .big{font:300 92px/1 'Montserrat',sans-serif;color:var(--glow)}
+.stars{display:flex;gap:4px;margin-bottom:8px}
+.stars svg{width:22px;height:22px;fill:var(--glow)}
+.rev p{color:var(--muted);max-width:30em}
+.rev p b{color:var(--text);font-weight:500}
+/* faq */
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line-l)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-size:18px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 28px/1 'Montserrat',sans-serif;color:var(--pine);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--ink-m);max-width:44em}
+/* contacts */
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.ct-card{border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.ct-row small{display:block;color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.ct-row a,.ct-row span{font-size:18px;text-decoration:none}
+.ct-row a:hover{color:var(--glow)}
+.ct-photo{border-radius:24px;overflow:hidden;min-height:320px;position:relative}
+.ct-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.mbar{display:none}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv-img{clip-path:inset(12% 0 0 0);transition:clip-path 1.1s var(--ease)}
+.rv-img.in{clip-path:inset(0 0 0 0)}
+@media (max-width:1000px){
+  nav.menu{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:34px}
+  .aframe{max-width:420px}
+  .sec-head{grid-template-columns:1fr;gap:14px}
+  .feat{grid-template-columns:1fr 1fr}
+  .c-banya,.c-chan,.c-kamin,.c-terr,.c-sleep{grid-column:auto;min-height:340px}
+  .c-banya{grid-column:1 / -1}
+  .list-plain{grid-template-columns:1fr 1fr}
+  .prices,.picker,.contacts{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+  .how{grid-template-columns:1fr 1fr}
+  .rev{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .top .btn{display:none}
+  .brand span{display:none}
+  .hero{padding:34px 0 50px}
+  .sec{padding:68px 0}
+  .feat{grid-template-columns:1fr}
+  .c-banya,.c-chan,.c-kamin,.c-terr,.c-sleep{grid-column:auto;min-height:330px}
+  .list-plain{grid-template-columns:1fr}
+  .plist{padding:4px 18px}
+  .prow{flex-direction:column;gap:6px}
+  .pk-l,.pk-r{padding:22px}
+  .gal{grid-auto-rows:170px}
+  .how{grid-template-columns:1fr}
+  .rev{padding:26px}
+  .rev .big{font-size:72px}
+  .ct-card{padding:24px}
+  .aframe{max-width:320px}
+  .badge-fire{right:0;bottom:6%;max-width:180px;font-size:14px;padding:10px 12px}
+  .cta .btn{width:100%}
+  .trust{gap:20px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(14,19,17,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);gap:10px;align-items:center}
+  .mbar .btn{flex:1;min-height:50px}
+  .mbar .mp{font-size:13px;color:var(--muted);line-height:1.2}
+  .mbar .mp b{display:block;color:var(--glow);font:500 16px/1.2 'Montserrat',sans-serif}
+}
+@media (max-width:360px){
+  .langs button{padding:6px 7px}
+  .brand b{font-size:16px;letter-spacing:.14em}
+  .hero h1{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 .ln>span{transform:none}
+  .led path{stroke-dashoffset:0}
+  .aframe .ph img{transform:none}
+  .rv{opacity:1;transform:none}
+  .rv-img{clip-path:none}
+  #sparks{display:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar" data-i18n="demo">Демо-версия сайта, подготовлено Verba</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Особняк">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 29 29H3Z" fill="none" stroke="#f3c36b" stroke-width="1.6"/><path d="M16 14v15M11 29l5-9 5 9" fill="none" stroke="#f3c36b" stroke-width="1.2"/></svg>
+      <div><b data-i18n="brand">Особняк</b><span data-i18n="brandSub">A-frame · Караганда</span></div>
+    </a>
+    <nav class="menu" aria-label="Разделы">
+      <a href="#dom" data-i18n="nD">Дом</a>
+      <a href="#ceny" data-i18n="nC">Цены</a>
+      <a href="#podbor" data-i18n="nP">Расчёт</a>
+      <a href="#foto" data-i18n="nF">Фото</a>
+      <a href="#kontakty" data-i18n="nK">Контакты</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Язык">
+      <button type="button" data-lang="ru" aria-pressed="true">РУС</button>
+      <button type="button" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+      <button type="button" data-lang="en" aria-pressed="false">ENG</button>
+    </div>
+    <a class="btn btn-wa wa-link" data-msg="msgTop" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg><span data-i18n="ctaShort">Забронировать</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+            <h1><span class="ln"><span data-i18n="h1a">Свой дом <span style="white-space:nowrap">A-frame</span></span></span><span class="ln"><span data-i18n="h1b">с баней на дровах</span></span><span class="ln"><span data-i18n="h1c"><em>и горячим чаном</em></span></span></h1>
+      <p class="lead" data-i18n="lead"><b>Караганда, аренда на сутки.</b> Закрытая территория только для вашей компании: <b>баня внутри дома</b>, чан под открытым небом, беседка с мангалом. До 6 гостей с ночёвкой.</p>
+      <div class="price-chip" data-row="budni"><span data-i18n="from">сутки от</span><b data-f="price">80 000 ₸</b></div>
+      <div class="cta">
+        <a class="btn btn-wa mag wa-link" data-msg="msgHero" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg><span data-i18n="ctaHero">Узнать свободные даты</span></a>
+        <a class="btn btn-ghost mag" href="#podbor" data-i18n="ctaCalc">Рассчитать стоимость</a>
+      </div>
+      <div class="trust">
+        <a href="https://2gis.kz/karaganda/firm/70000001114206607/tab/reviews" target="_blank" rel="noopener"><b>4,8 <i>★</i></b><span data-i18n="t1">31 отзыв в 2ГИС</span></a>
+        <a href="https://www.instagram.com/osobnyak.karaganda/" target="_blank" rel="noopener"><b data-i18n="t2n">9,6 тыс.</b><span data-i18n="t2">подписчиков в Instagram</span></a>
+        <div style="display:flex;flex-direction:column;gap:2px"><b style="font:400 28px/1.1 Montserrat,sans-serif">14:00</b><span style="font-size:14px;color:var(--muted)" data-i18n="t3">заезд, выезд до 12:00</span></div>
+      </div>
+    </div>
+    <div class="aframe">
+      <div class="ph"><img src="img/holl.jpg" alt="Гостиная дома: люстра под коньком крыши, винтовая лестница, камин" data-i18n-alt="altHero" width="565" height="1000" style="object-position:50% 38%" fetchpriority="high"></div>
+      <svg class="led" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100 50 0 100 100"/></svg>
+      <canvas id="sparks" aria-hidden="true"></canvas>
+      <div class="badge-fire"><b data-i18n="bfB">Баня на дровах</b><span data-i18n="bfT">прямо внутри дома</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="dom">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 data-i18n="dH">Всё на территории — <em>только ваше</em></h2></div>
+      <p data-i18n="dP">Никаких соседей и общих зон: дом, баня, чан и беседка на закрытой территории. Привозите свою еду и напитки — остальное уже на месте.</p>
+    </div>
+    <div class="feat">
+      <article class="card c-banya rv"><img src="img/banya.jpg" alt="Парная с печью и деревянными полками" data-i18n-alt="altBanya" loading="lazy"><div class="tx"><h3 data-i18n="f1h">Баня в доме</h3><p data-i18n="f1p">Топится дровами. Полотенца, тапочки, гель для душа, шампунь, зубные щётки и паста — уже здесь.</p></div></article>
+      <article class="card c-chan rv" data-row="chan"><img src="img/chan_par.jpg" alt="Горячий чан с паром у дома" data-i18n-alt="altChan" loading="lazy"><div class="tx"><h3 data-i18n="f2h">Горячий чан</h3><p><span data-i18n="f2p">Под открытым небом, топится печью на дровах.</span> <span data-f="price" style="color:var(--glow)">25 000 ₸</span></p></div></article>
+      <article class="card c-kamin rv"><img src="img/kamin_ogon.jpg" alt="Камин с огнём в кирпичной стене" data-i18n-alt="altKamin" loading="lazy"><div class="tx"><h3 data-i18n="f3h">Камин</h3><p data-i18n="f3p">Трещат дрова, пока топится баня.</p></div></article>
+      <article class="card c-terr rv"><img src="img/terrasa_kino.jpg" alt="Терраса вечером, экран проектора" data-i18n-alt="altTerr" loading="lazy"><div class="tx"><h3 data-i18n="f4h">Беседка и терраса</h3><p data-i18n="f4p">Розжиг, решётка и шампуры есть. Угли или дрова для мангала — свои.</p></div></article>
+      <article class="card c-sleep rv"><img src="img/mansarda.jpg" alt="Спальня на мансарде с треугольным окном" data-i18n-alt="altSleep" loading="lazy"><div class="tx"><h3 data-i18n="f5h">6 спальных мест</h3><p data-i18n="f5p">Две кровати и диван. Спальня на мансарде под треугольным окном.</p></div></article>
+    </div>
+    <div class="list-plain">
+      <div class="li rv"><b data-i18n="l1b">Посуда для готовки</b><span data-i18n="l1t">Готовьте сами, как дома.</span></div>
+      <div class="li rv"><b data-i18n="l2b">Чай, кофе, сахар, соль</b><span data-i18n="l2t">И фильтрованная вода.</span></div>
+      <div class="li rv"><b data-i18n="l3b">Своя еда и напитки</b><span data-i18n="l3t">Кафе на территории нет — берите любимое с собой.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="ceny">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 data-i18n="cH">Сутки в доме — <em>для всей компании</em></h2></div>
+      <p data-i18n="cP">Цена за весь дом, а не за человека: до 6 гостей с ночёвкой уже входят.</p>
+    </div>
+    <div class="prices">
+      <div class="plist">
+        <div class="prow" data-row="budni"><div class="nm"><span data-i18n="p1">Сутки в будни</span><small data-i18n="p1s">понедельник — четверг, до 6 гостей</small></div><div class="pr" data-f="price">80 000 ₸</div></div>
+        <div class="prow" data-row="vyhodnye"><div class="nm"><span data-i18n="p2">Сутки в выходные и праздники</span><small data-i18n="p2s">пятница — воскресенье, до 6 гостей</small></div><div class="pr" data-f="price">90 000 ₸</div></div>
+        <div class="prow" data-row="chan"><div class="nm"><span data-i18n="p3">Горячий чан</span><small data-i18n="p3s">оплачивается отдельно</small></div><div class="pr" data-f="price">25 000 ₸</div></div>
+        <div class="prow" data-row="gost"><div class="nm"><span data-i18n="p4">Каждый гость сверх шести</span><small data-i18n="p4s">дети старше 2 лет оплачиваются</small></div><div class="pr" data-f="price">5 000 ₸</div></div>
+        <div class="prow" data-row="dnem"><div class="nm"><span data-i18n="p5">Отдых без ночёвки</span><small data-i18n="p5s">на территории до 12 гостей</small></div><div class="pr ask" data-f="price" data-i18n="ask">уточняйте в WhatsApp</div></div>
+      </div>
+      <div class="terms">
+        <h3 data-i18n="tH">Условия брони</h3>
+        <ul>
+          <li><span data-i18n="tr1">Бронь — по предоплате <b>{pre}</b></span></li>
+          <li><span data-i18n="tr2">Отмена меньше чем за 7 суток — предоплата не возвращается</span></li>
+          <li><span data-i18n="tr3">Заезд <b>после 14:00</b>, выезд <b>до 12:00</b> следующего дня</span></li>
+          <li><span data-i18n="tr4">С ночёвкой — до 6 гостей, без ночёвки — до 12</span></li>
+        </ul>
+        <a class="btn btn-wa wa-link" data-msg="msgPrice" href="#" target="_blank" rel="noopener" style="margin-top:24px;width:100%"><span data-i18n="ctaDate">Проверить дату</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="podbor">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 data-i18n="kH">Сколько будет стоить <em>ваш вечер</em></h2></div>
+      <p data-i18n="kP">Выберите дату и сколько вас — посчитаем сумму и соберём сообщение для брони.</p>
+    </div>
+    <div class="picker rv">
+      <div class="pk-l">
+        <div class="step"><label for="dt" data-i18n="s1">Дата заезда</label><input type="date" id="dt"><p class="hint" id="dayHint" data-i18n="s1h">Пн–чт — цена будней, пт–вс и праздники — выходных.</p></div>
+        <div class="step"><span class="lb" data-i18n="s2">Когда</span><div class="seg" id="segDay"><button type="button" data-v="wd" aria-pressed="true" data-i18n="s2a">Будни</button><button type="button" data-v="we" aria-pressed="false" data-i18n="s2b">Выходные</button></div></div>
+        <div class="step"><span class="lb" data-i18n="s3">Гостей</span><div class="stepper"><button type="button" id="gm" aria-label="Меньше">−</button><output id="gn">4</output><button type="button" id="gp" aria-label="Больше">+</button></div><p class="hint" id="gHint"></p></div>
+        <div class="step" data-row-opt="chan"><span class="lb" data-i18n="s4">Горячий чан</span><div class="seg" id="segChan"><button type="button" data-v="1" aria-pressed="true" data-i18n="yes">Да</button><button type="button" data-v="0" aria-pressed="false" data-i18n="no">Нет</button></div></div>
+      </div>
+      <div class="pk-r">
+        <div class="sum"><small data-i18n="sumL">Итого за сутки</small><b id="sum">105 000 ₸</b></div>
+        <ul class="breakdown" id="bd"></ul>
+        <div class="msg" id="msgPrev"></div>
+        <a class="btn btn-wa mag" id="pkBtn" href="#" target="_blank" rel="noopener"><span data-i18n="pkBtn">Отправить в WhatsApp</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="foto" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 data-i18n="gH">Дом, <em>в котором живёт душа</em></h2></div>
+      <p data-i18n="gP">Высокий потолок с люстрой, винтовая лестница, кирпич и дерево. Нажмите на фото, чтобы рассмотреть.</p>
+    </div>
+    <div class="gal">
+      <button type="button" class="g-tall rv-img" data-full="img/banya2.jpg"><img src="img/banya2.jpg" alt="Парная за стеклом с подсветкой" data-i18n-alt="g8" loading="lazy"></button>
+      <button type="button" class="rv-img" data-full="img/zakat.jpg"><img src="img/zakat.jpg" alt="Дом A-frame на закате" data-i18n-alt="g2" loading="lazy"></button>
+      <button type="button" class="g-tall rv-img" data-full="img/kamin.jpg"><img src="img/kamin.jpg" alt="Камин, зеркало в золотой раме и картины" data-i18n-alt="g3" loading="lazy"></button>
+      <button type="button" class="rv-img" data-full="img/lyustra.jpg"><img src="img/lyustra.jpg" alt="Люстра у панорамного окна" data-i18n-alt="g4" loading="lazy"></button>
+      <button type="button" class="g-tall rv-img" data-full="img/spalnya.jpg"><img src="img/spalnya.jpg" alt="Спальня с резным зеркалом и люстрой" data-i18n-alt="g5" loading="lazy"></button>
+      <button type="button" class="rv-img" data-full="img/pech.jpg"><img src="img/pech.jpg" alt="Печь чана с огнём" data-i18n-alt="g6" loading="lazy"></button>
+      <button type="button" class="g-tall rv-img" data-full="img/gostinaya.jpg"><img src="img/gostinaya.jpg" alt="Диван у панорамного окна, картины на стене" data-i18n-alt="g7" loading="lazy"></button>
+      <button type="button" class="rv-img" data-full="img/chan.jpg"><img src="img/chan.jpg" alt="Дом A-frame днём, пар от чана" data-i18n-alt="g1" loading="lazy"></button>
+      <button type="button" class="rv-img" data-full="img/zakat_chan.jpg"><img src="img/zakat_chan.jpg" alt="Терраса и чан на закате" data-i18n-alt="g9" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+<dialog class="lb" id="lb"><button type="button" class="x" aria-label="Закрыть">×</button></dialog>
+
+<section class="sec light" id="kak">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 data-i18n="hH">Четыре шага <em>до бани</em></h2></div></div>
+    <ol class="how">
+      <li class="rv"><b data-i18n="h1">Напишите в WhatsApp</b><span data-i18n="h1t">Дата и сколько вас — этого достаточно.</span></li>
+      <li class="rv"><b data-i18n="h2">Подтвердим дату</b><span data-i18n="h2t">Скажем, свободна ли, и назовём сумму.</span></li>
+      <li class="rv"><b data-i18n="h3">Внесите предоплату</b><span data-i18n="h3t">{pre} — и дом закреплён за вами.</span></li>
+      <li class="rv"><b data-i18n="h4">Приезжайте после 14:00</b><span data-i18n="h4t">Баня, чан и беседка ждут. Выезд до 12:00.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="otzyvy">
+  <div class="wrap">
+    <div class="rev rv">
+      <div class="big">4,8</div>
+      <div>
+        <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .7-5.3 4.8 1.6 7L12 17.5 5.7 21l1.6-7L2 9.3l7-.7Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .7-5.3 4.8 1.6 7L12 17.5 5.7 21l1.6-7L2 9.3l7-.7Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .7-5.3 4.8 1.6 7L12 17.5 5.7 21l1.6-7L2 9.3l7-.7Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .7-5.3 4.8 1.6 7L12 17.5 5.7 21l1.6-7L2 9.3l7-.7Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .7-5.3 4.8 1.6 7L12 17.5 5.7 21l1.6-7L2 9.3l7-.7Z"/></svg></div>
+        <p data-i18n="rP"><b>31 отзыв в 2ГИС.</b> Гости пишут о нас сами — почитайте, прежде чем бронировать.</p>
+      </div>
+      <a class="btn btn-ghost" href="https://2gis.kz/karaganda/firm/70000001114206607/tab/reviews" target="_blank" rel="noopener" data-i18n="rBtn">Читать отзывы</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 data-i18n="qH">Перед <em>бронью</em></h2></div></div>
+    <div class="faq">
+      <details><summary data-i18n="q1">Сколько человек можно?</summary><p data-i18n="a1">С ночёвкой в доме — до 6 гостей, это входит в цену суток. Без ночёвки на территории — до 12 гостей. За каждого гостя сверх шести — {gost}, дети старше 2 лет тоже считаются.</p></details>
+      <details><summary data-i18n="q2">Что взять с собой?</summary><p data-i18n="a2">Еду, напитки и угли или дрова для мангала. Полотенца, тапочки, гель, шампунь, зубные щётки, посуда, чай и кофе — уже в доме.</p></details>
+      <details><summary data-i18n="q3">Чан входит в стоимость?</summary><p data-i18n="a3">Нет, горячий чан оплачивается отдельно — {chan}. Баня в доме входит в цену суток.</p></details>
+      <details><summary data-i18n="q4">Как закрепить дату?</summary><p data-i18n="a4">Напишите нам в WhatsApp, мы подтвердим дату. Бронь — по предоплате {pre}.</p></details>
+      <details><summary data-i18n="q5">Если планы изменятся?</summary><p data-i18n="a5">При отмене меньше чем за 7 суток до заезда предоплата не возвращается. Если отменяете раньше — напишите нам.</p></details>
+      <details><summary data-i18n="q6">Во сколько заезд и выезд?</summary><p data-i18n="a6">Заезд после 14:00, выезд до 12:00 следующего дня.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kontakty">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 data-i18n="ctH">Ждём вас <em>в Особняке</em></h2></div></div>
+    <div class="contacts">
+      <div class="ct-card">
+        <div class="ct-row"><small data-i18n="ctA">Адрес</small><a href="https://2gis.kz/karaganda/firm/70000001114206607" target="_blank" rel="noopener" data-i18n="addr">Караганда, Интернациональная улица, 17/1 — открыть в 2ГИС</a></div>
+        <div class="ct-row"><small>WhatsApp</small><a class="wa-link" data-msg="msgTop" href="#" target="_blank" rel="noopener" data-i18n="ctW">Написать нам</a></div>
+        <div class="ct-row"><small>Instagram</small><a href="https://www.instagram.com/osobnyak.karaganda/" target="_blank" rel="noopener">@osobnyak.karaganda</a></div>
+        <a class="btn btn-wa mag wa-link" data-msg="msgHero" href="#" target="_blank" rel="noopener" style="margin-top:auto"><span data-i18n="ctaHero">Узнать свободные даты</span></a>
+      </div>
+      <div class="ct-photo rv-img"><img src="img/zakat_chan.jpg" alt="Терраса и чан на закате" data-i18n-alt="g9" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span data-i18n="foot">© Особняк, Караганда</span><span data-i18n="demo">Демо-версия сайта, подготовлено Verba</span></div></footer>
+
+<div class="mbar">
+  <div class="mp" data-row="budni"><span data-i18n="from">сутки от</span><b data-f="price">80 000 ₸</b></div>
+  <a class="btn btn-wa wa-link" data-msg="msgHero" href="#" target="_blank" rel="noopener"><span data-i18n="ctaShort">Забронировать</span></a>
+</div>
+
+<script>
+const WA='77026563086';
+const P={budni:80000,vyhodnye:90000,chan:25000,gost:5000,predoplata:20000};
+const T={
+ru:{demo:'Демо-версия сайта, подготовлено Verba',brand:'Особняк',brandSub:'A-frame · Караганда',nD:'Дом',nC:'Цены',nP:'Расчёт',nF:'Фото',nK:'Контакты',ctaShort:'Забронировать',
+city:'Караганда · аренда дома посуточно',h1a:'Свой дом <span style="white-space:nowrap">A-frame</span>',h1b:'с баней на дровах',h1c:'<em>и горячим чаном</em>',
+lead:'<b>Караганда, аренда на сутки.</b> Закрытая территория только для вашей компании: <b>баня внутри дома</b>, чан под открытым небом, беседка с мангалом. До 6 гостей с ночёвкой.',
+from:'сутки от',ctaHero:'Узнать свободные даты',ctaCalc:'Рассчитать стоимость',t1:'31 отзыв в 2ГИС',t2n:'9,6 тыс.',t2:'подписчиков в Instagram',t3:'заезд, выезд до 12:00',
+bfB:'Баня на дровах',bfT:'прямо внутри дома',
+dK:'Что внутри',dH:'Всё на территории — <em>только ваше</em>',dP:'Никаких соседей и общих зон: дом, баня, чан и беседка на закрытой территории. Привозите свою еду и напитки — остальное уже на месте.',
+f1h:'Баня в доме',f1p:'Топится дровами. Полотенца, тапочки, гель для душа, шампунь, зубные щётки и паста — уже здесь.',
+f2h:'Горячий чан',f2p:'Под открытым небом, топится печью на дровах.',f3h:'Камин',f3p:'Трещат дрова, пока топится баня.',
+f4h:'Беседка и терраса',f4p:'Розжиг, решётка и шампуры есть. Угли или дрова для мангала — свои.',f5h:'6 спальных мест',f5p:'Две кровати и диван. Спальня на мансарде под треугольным окном.',
+l1b:'Посуда для готовки',l1t:'Готовьте сами, как дома.',l2b:'Чай, кофе, сахар, соль',l2t:'И фильтрованная вода.',l3b:'Своя еда и напитки',l3t:'Кафе на территории нет — берите любимое с собой.',
+cK:'Цены',cH:'Сутки в доме — <em>для всей компании</em>',cP:'Цена за весь дом, а не за человека: до 6 гостей с ночёвкой уже входят.',
+p1:'Сутки в будни',p1s:'понедельник — четверг, до 6 гостей',p2:'Сутки в выходные и праздники',p2s:'пятница — воскресенье, до 6 гостей',p3:'Горячий чан',p3s:'оплачивается отдельно',p4:'Каждый гость сверх шести',p4s:'дети старше 2 лет оплачиваются',p5:'Отдых без ночёвки',p5s:'на территории до 12 гостей',ask:'уточняйте в WhatsApp',
+tH:'Условия брони',tr1:'Бронь — по предоплате <b>{pre}</b>',tr2:'Отмена меньше чем за 7 суток — предоплата не возвращается',tr3:'Заезд <b>после 14:00</b>, выезд <b>до 12:00</b> следующего дня',tr4:'С ночёвкой — до 6 гостей, без ночёвки — до 12',ctaDate:'Проверить дату',
+kK:'Расчёт за минуту',kH:'Сколько будет стоить <em>ваш вечер</em>',kP:'Выберите дату и сколько вас — посчитаем сумму и соберём сообщение для брони.',
+s1:'Дата заезда',s1h:'Пн–чт — цена будней, пт–вс и праздники — выходных.',s2:'Когда',s2a:'Будни',s2b:'Выходные',s3:'Гостей',s4:'Горячий чан',yes:'Да',no:'Нет',sumL:'Итого за сутки',pkBtn:'Отправить в WhatsApp',
+bBase:'Дом на сутки, до 6 гостей',bExtra:'Гости сверх шести',bChan:'Горячий чан',bPre:'Предоплата для брони',gOver:'С ночёвкой в доме — до 6 гостей, остальные — без ночёвки.',gMax:'На территории — до 12 гостей.',
+gK:'Фото',gH:'Дом, <em>в котором живёт душа</em>',gP:'Высокий потолок с люстрой, винтовая лестница, кирпич и дерево. Нажмите на фото, чтобы рассмотреть.',
+hK:'Как забронировать',hH:'Четыре шага <em>до бани</em>',h1:'Напишите в WhatsApp',h1t:'Дата и сколько вас — этого достаточно.',h2:'Подтвердим дату',h2t:'Скажем, свободна ли, и назовём сумму.',h3:'Внесите предоплату',h3t:'{pre} — и дом закреплён за вами.',h4:'Приезжайте после 14:00',h4t:'Баня, чан и беседка ждут. Выезд до 12:00.',
+rP:'<b>31 отзыв в 2ГИС.</b> Гости пишут о нас сами — почитайте, прежде чем бронировать.',rBtn:'Читать отзывы',
+qK:'Вопросы',qH:'Перед <em>бронью</em>',q1:'Сколько человек можно?',a1:'С ночёвкой в доме — до 6 гостей, это входит в цену суток. Без ночёвки на территории — до 12 гостей. За каждого гостя сверх шести — {gost}, дети старше 2 лет тоже считаются.',
+q2:'Что взять с собой?',a2:'Еду, напитки и угли или дрова для мангала. Полотенца, тапочки, гель, шампунь, зубные щётки, посуда, чай и кофе — уже в доме.',
+q3:'Чан входит в стоимость?',a3:'Нет, горячий чан оплачивается отдельно — {chan}. Баня в доме входит в цену суток.',q4:'Как закрепить дату?',a4:'Напишите нам в WhatsApp, мы подтвердим дату. Бронь — по предоплате {pre}.',
+q5:'Если планы изменятся?',a5:'При отмене меньше чем за 7 суток до заезда предоплата не возвращается. Если отменяете раньше — напишите нам.',q6:'Во сколько заезд и выезд?',a6:'Заезд после 14:00, выезд до 12:00 следующего дня.',
+kK2:'Контакты',ctH:'Ждём вас <em>в Особняке</em>',ctA:'Адрес',addr:'Караганда, Интернациональная улица, 17/1 — открыть в 2ГИС',ctW:'Написать нам',foot:'© Особняк, Караганда',
+altHero:'Гостиная дома: люстра под коньком крыши, винтовая лестница, камин',altBanya:'Парная с печью и деревянными полками',altChan:'Горячий чан с паром у дома',altKamin:'Камин с огнём в кирпичной стене',altTerr:'Терраса вечером, экран проектора',altSleep:'Спальня на мансарде с треугольным окном',
+g1:'Дом A-frame днём, пар от чана',g2:'Дом A-frame на закате',g3:'Камин, зеркало в золотой раме и картины',g4:'Люстра у панорамного окна',g5:'Спальня с резным зеркалом и люстрой',g6:'Печь чана с огнём',g7:'Диван у панорамного окна, картины на стене',g8:'Парная за стеклом с подсветкой',g9:'Терраса и чан на закате',
+msgTop:'Здравствуйте! Пишу с сайта. Хочу узнать про аренду дома.',msgHero:'Здравствуйте! Пишу с сайта. Подскажите, пожалуйста, свободные даты.',msgPrice:'Здравствуйте! Пишу с сайта. Хочу проверить, свободна ли дата: ',
+mHi:'Здравствуйте! Хочу забронировать дом.',mDate:'Дата заезда',mDay:'Дни',mGuests:'Гостей',mChan:'Чан',mSum:'По расчёту на сайте',wdN:'будни',weN:'выходные',dateAny:'подскажите свободные',dWd:'Это будний день — цена будней.',dWe:'Это выходной — цена выходных.'},
+kk:{demo:'Сайттың демо-нұсқасы, Verba дайындады',brand:'Особняк',brandSub:'A-frame · Қарағанды',nD:'Үй',nC:'Бағалар',nP:'Есептеу',nF:'Фото',nK:'Байланыс',ctaShort:'Брондау',
+city:'Қарағанды · үйді тәулікке жалға беру',h1a:'Өз <span style="white-space:nowrap">A-frame</span> үйіңіз',h1b:'отынмен жағылатын моншасымен',h1c:'<em>және ыстық шанмен</em>',
+lead:'<b>Қарағанды, тәулікке жалға.</b> Тек сіздің компанияңызға арналған жабық аумақ: <b>үйдің ішіндегі монша</b>, ашық аспан астындағы шан, мангалы бар беседка. Түнеумен 6 қонаққа дейін.',
+from:'тәулігі',ctaHero:'Бос күндерді білу',ctaCalc:'Бағасын есептеу',t1:'2ГИС-те 31 пікір',t2n:'9,6 мың',t2:'Instagram-дағы жазылушы',t3:'кіру, шығу 12:00-ге дейін',
+bfB:'Отынмен жағылатын монша',bfT:'дәл үйдің ішінде',
+dK:'Ішінде не бар',dH:'Аумақтағы бәрі — <em>тек сіздікі</em>',dP:'Көршілер мен ортақ аймақтар жоқ: үй, монша, шан және беседка жабық аумақта. Тамақ пен сусынды өзіңізбен әкеліңіз — қалғаны орнында.',
+f1h:'Үйдегі монша',f1p:'Отынмен жағылады. Сүлгі, тәпішке, душ гелі, сусабын, тіс щеткасы мен пастасы — бәрі бар.',
+f2h:'Ыстық шан',f2p:'Ашық аспан астында, отын пешімен жылытылады.',f3h:'Камин',f3p:'Монша жылынып жатқанда отын шытырлайды.',
+f4h:'Беседка мен терраса',f4p:'Тұтатқыш, тор және шампур бар. Мангалға көмір немесе отын — өзіңізден.',f5h:'6 ұйықтайтын орын',f5p:'Екі төсек және диван. Мансардадағы үшбұрышты терезенің астындағы жатын бөлме.',
+l1b:'Ас әзірлеуге ыдыс',l1t:'Үйдегідей өзіңіз дайындаңыз.',l2b:'Шай, кофе, қант, тұз',l2t:'Және сүзілген су.',l3b:'Өз тамағыңыз бен сусыныңыз',l3t:'Аумақта кафе жоқ — сүйікті асыңызды ала келіңіз.',
+cK:'Бағалар',cH:'Үйде бір тәулік — <em>бүкіл компанияға</em>',cP:'Баға адам басына емес, бүкіл үйге: түнеумен 6 қонаққа дейін кіреді.',
+p1:'Жұмыс күндері тәулік',p1s:'дүйсенбі — бейсенбі, 6 қонаққа дейін',p2:'Демалыс және мереке күндері тәулік',p2s:'жұма — жексенбі, 6 қонаққа дейін',p3:'Ыстық шан',p3s:'бөлек төленеді',p4:'Алтыдан асқан әр қонақ',p4s:'2 жастан асқан балалар төлейді',p5:'Түнеусіз демалыс',p5s:'аумақта 12 қонаққа дейін',ask:'WhatsApp арқылы нақтылаңыз',
+tH:'Брондау шарттары',tr1:'Бронь — <b>{pre}</b> алдын ала төлеммен',tr2:'7 тәуліктен аз уақыт қалғанда бас тартсаңыз, алдын ала төлем қайтарылмайды',tr3:'Кіру <b>14:00-ден кейін</b>, шығу келесі күні <b>12:00-ге дейін</b>',tr4:'Түнеумен — 6 қонаққа дейін, түнеусіз — 12-ге дейін',ctaDate:'Күнді тексеру',
+kK:'Бір минутта есептеу',kH:'<em>Сіздің кешіңіз</em> қанша тұрады',kP:'Күнді және неше адам екеніңізді таңдаңыз — соманы есептеп, брондауға хабарлама дайындаймыз.',
+s1:'Кіру күні',s1h:'Дс–бс — жұмыс күнінің бағасы, жм–жс және мерекелер — демалыс бағасы.',s2:'Қашан',s2a:'Жұмыс күні',s2b:'Демалыс',s3:'Қонақ саны',s4:'Ыстық шан',yes:'Иә',no:'Жоқ',sumL:'Тәулігіне барлығы',pkBtn:'WhatsApp-қа жіберу',
+bBase:'Үй бір тәулікке, 6 қонаққа дейін',bExtra:'Алтыдан асқан қонақтар',bChan:'Ыстық шан',bPre:'Брондауға алдын ала төлем',gOver:'Үйде түнеумен — 6 қонаққа дейін, қалғандары — түнеусіз.',gMax:'Аумақта — 12 қонаққа дейін.',
+gK:'Фото',gH:'<em>Жаны бар</em> үй',gP:'Люстрасы бар биік төбе, бұрама баспалдақ, кірпіш пен ағаш. Фотоны үлкейту үшін басыңыз.',
+hK:'Қалай брондауға болады',hH:'Моншаға дейін <em>төрт қадам</em>',h1:'WhatsApp-қа жазыңыз',h1t:'Күні және неше адам екеніңіз — осы жеткілікті.',h2:'Күнді растаймыз',h2t:'Бос па, жоқ па айтамыз және соманы атаймыз.',h3:'Алдын ала төлем жасаңыз',h3t:'{pre} — және үй сізге бекітіледі.',h4:'14:00-ден кейін келіңіз',h4t:'Монша, шан және беседка күтіп тұр. Шығу 12:00-ге дейін.',
+rP:'<b>2ГИС-те 31 пікір.</b> Қонақтар біз туралы өздері жазады — брондамас бұрын оқып шығыңыз.',rBtn:'Пікірлерді оқу',
+qK:'Сұрақтар',qH:'<em>Брондау</em> алдында',q1:'Неше адам болуға болады?',a1:'Үйде түнеумен — 6 қонаққа дейін, бұл тәулік бағасына кіреді. Түнеусіз аумақта — 12 қонаққа дейін. Алтыдан асқан әр қонаққа — {gost}, 2 жастан асқан балалар да есептеледі.',
+q2:'Өзіммен не алу керек?',a2:'Тамақ, сусын және мангалға көмір немесе отын. Сүлгі, тәпішке, гель, сусабын, тіс щеткалары, ыдыс, шай мен кофе — үйде бар.',
+q3:'Шан бағаға кіре ме?',a3:'Жоқ, ыстық шан бөлек төленеді — {chan}. Үйдегі монша тәулік бағасына кіреді.',q4:'Күнді қалай бекітуге болады?',a4:'Бізге WhatsApp-қа жазыңыз, күнді растаймыз. Бронь — {pre} алдын ала төлеммен.',
+q5:'Жоспар өзгерсе ше?',a5:'Кіруге 7 тәуліктен аз қалғанда бас тартсаңыз, алдын ала төлем қайтарылмайды. Ертерек бас тартсаңыз — бізге жазыңыз.',q6:'Кіру және шығу уақыты?',a6:'Кіру 14:00-ден кейін, шығу келесі күні 12:00-ге дейін.',
+kK2:'Байланыс',ctH:'<em>Особнякта</em> күтеміз',ctA:'Мекенжай',addr:'Қарағанды, Интернациональная көшесі, 17/1 — 2ГИС-те ашу',ctW:'Бізге жазу',foot:'© Особняк, Қарағанды',
+altHero:'Үйдің қонақ бөлмесі: люстра, бұрама баспалдақ, камин',altBanya:'Пеші және ағаш сөрелері бар бу бөлмесі',altChan:'Үй жанындағы буы бұрқыраған ыстық шан',altKamin:'Кірпіш қабырғадағы жанып тұрған камин',altTerr:'Кешкі терраса, проектор экраны',altSleep:'Үшбұрышты терезесі бар мансардадағы жатын бөлме',
+g1:'Күндізгі A-frame үйі, шанның буы',g2:'Күн батқандағы A-frame үйі',g3:'Камин, алтын жақтаулы айна және суреттер',g4:'Панорамалық терезе жанындағы люстра',g5:'Ойма айнасы бар жатын бөлме',g6:'Шан пешіндегі от',g7:'Панорамалық терезе жанындағы диван',g8:'Шыны артындағы жарықты бу бөлмесі',g9:'Күн батқандағы терраса мен шан',
+msgTop:'Сәлеметсіз бе! Сайттан жазып отырмын. Үйді жалға алу туралы білгім келеді.',msgHero:'Сәлеметсіз бе! Сайттан жазып отырмын. Бос күндерді айтып жібересіз бе?',msgPrice:'Сәлеметсіз бе! Сайттан жазып отырмын. Мына күн бос па: ',
+mHi:'Сәлеметсіз бе! Үйді брондағым келеді.',mDate:'Кіру күні',mDay:'Күндер',mGuests:'Қонақ саны',mChan:'Шан',mSum:'Сайттағы есеп бойынша',wdN:'жұмыс күні',weN:'демалыс',dateAny:'бос күндерді айтыңызшы',dWd:'Бұл жұмыс күні — жұмыс күнінің бағасы.',dWe:'Бұл демалыс күні — демалыс бағасы.'},
+en:{demo:'Demo version of the website, prepared by Verba',brand:'Osobnyak',brandSub:'A-frame · Karaganda',nD:'House',nC:'Prices',nP:'Estimate',nF:'Photos',nK:'Contacts',ctaShort:'Book',
+city:'Karaganda · daily house rental',h1a:'Your own <span style="white-space:nowrap">A-frame</span>',h1b:'with a wood-fired sauna',h1c:'<em>and a hot tub</em>',
+lead:'<b>Karaganda, rented by the day.</b> A fenced-in property just for your group: <b>a sauna inside the house</b>, an open-air hot tub, a gazebo with a grill. Up to 6 guests overnight.',
+from:'per day from',ctaHero:'Check available dates',ctaCalc:'Estimate the price',t1:'31 reviews on 2GIS',t2n:'9.6K',t2:'Instagram followers',t3:'check-in, check-out by 12:00',
+bfB:'Wood-fired sauna',bfT:'right inside the house',
+dK:'What’s inside',dH:'Everything here — <em>is yours alone</em>',dP:'No neighbours, no shared areas: the house, sauna, hot tub and gazebo sit on a fenced-in property. Bring your own food and drinks — everything else is ready.',
+f1h:'Sauna in the house',f1p:'Wood-fired. Towels, slippers, shower gel, shampoo, toothbrushes and toothpaste are provided.',
+f2h:'Hot tub',f2p:'Under the open sky, heated by a wood stove.',f3h:'Fireplace',f3p:'Logs crackle while the sauna heats up.',
+f4h:'Gazebo and terrace',f4p:'Fire starter, grill grate and skewers provided. Bring your own charcoal or firewood.',f5h:'Sleeps 6',f5p:'Two beds and a sofa. Loft bedroom under a triangular window.',
+l1b:'Cookware',l1t:'Cook as you would at home.',l2b:'Tea, coffee, sugar, salt',l2t:'Plus filtered water.',l3b:'Your own food and drinks',l3t:'There is no café on site — bring your favourites.',
+cK:'Prices',cH:'A day in the house — <em>for the whole group</em>',cP:'The price is for the whole house, not per person: up to 6 overnight guests included.',
+p1:'Weekday, 24 hours',p1s:'Monday — Thursday, up to 6 guests',p2:'Weekend or holiday, 24 hours',p2s:'Friday — Sunday, up to 6 guests',p3:'Hot tub',p3s:'paid separately',p4:'Each guest over six',p4s:'children over 2 are counted',p5:'Day visit, no overnight stay',p5s:'up to 12 guests on the property',ask:'ask us on WhatsApp',
+tH:'Booking terms',tr1:'Booking requires a <b>{pre}</b> deposit',tr2:'Cancel less than 7 days ahead and the deposit is non-refundable',tr3:'Check-in <b>after 14:00</b>, check-out <b>by 12:00</b> next day',tr4:'Overnight — up to 6 guests, day visit — up to 12',ctaDate:'Check a date',
+kK:'One-minute estimate',kH:'What <em>your evening</em> will cost',kP:'Pick a date and the number of guests — we’ll total it up and prepare a booking message.',
+s1:'Check-in date',s1h:'Mon–Thu is the weekday price, Fri–Sun and holidays the weekend price.',s2:'When',s2a:'Weekday',s2b:'Weekend',s3:'Guests',s4:'Hot tub',yes:'Yes',no:'No',sumL:'Total per day',pkBtn:'Send on WhatsApp',
+bBase:'House for 24 hours, up to 6 guests',bExtra:'Guests over six',bChan:'Hot tub',bPre:'Deposit to book',gOver:'Up to 6 guests stay overnight, the rest are day guests.',gMax:'Up to 12 guests on the property.',
+gK:'Photos',gH:'A house <em>with a soul</em>',gP:'High ceiling with a chandelier, spiral staircase, brick and wood. Tap a photo to enlarge.',
+hK:'How to book',hH:'Four steps <em>to the sauna</em>',h1:'Message us on WhatsApp',h1t:'The date and how many of you — that’s all.',h2:'We confirm the date',h2t:'We tell you if it’s free and the total.',h3:'Pay the deposit',h3t:'{pre} — and the house is yours.',h4:'Arrive after 14:00',h4t:'Sauna, hot tub and gazebo are waiting. Check-out by 12:00.',
+rP:'<b>31 reviews on 2GIS.</b> Guests write about us themselves — read them before you book.',rBtn:'Read reviews',
+qK:'Questions',qH:'Before <em>you book</em>',q1:'How many people?',a1:'Up to 6 guests overnight, included in the daily price. Up to 12 guests for a day visit. Each guest over six is {gost}; children over 2 are counted.',
+q2:'What should I bring?',a2:'Food, drinks and charcoal or firewood for the grill. Towels, slippers, gel, shampoo, toothbrushes, cookware, tea and coffee are in the house.',
+q3:'Is the hot tub included?',a3:'No, the hot tub is paid separately — {chan}. The sauna in the house is included in the daily price.',q4:'How do I secure a date?',a4:'Message us on WhatsApp and we’ll confirm the date. Booking requires a {pre} deposit.',
+q5:'What if plans change?',a5:'If you cancel less than 7 days before check-in, the deposit is non-refundable. Cancelling earlier — message us.',q6:'Check-in and check-out times?',a6:'Check-in after 14:00, check-out by 12:00 the next day.',
+kK2:'Contacts',ctH:'See you <em>at Osobnyak</em>',ctA:'Address',addr:'Karaganda, 17/1 Internatsionalnaya St — open in 2GIS',ctW:'Message us',foot:'© Osobnyak, Karaganda',
+altHero:'Living room: chandelier under the roof ridge, spiral staircase, fireplace',altBanya:'Steam room with stove and wooden benches',altChan:'Steaming hot tub by the house',altKamin:'Fireplace burning in a brick wall',altTerr:'Terrace in the evening, projector screen',altSleep:'Loft bedroom with a triangular window',
+g1:'The A-frame by day, steam from the hot tub',g2:'The A-frame at sunset',g3:'Fireplace, gilded mirror and paintings',g4:'Chandelier by the panoramic window',g5:'Bedroom with carved mirror',g6:'Hot tub stove with fire',g7:'Sofa by the panoramic window',g8:'Lit steam room behind glass',g9:'Terrace and hot tub at sunset',
+msgTop:'Hello! I found you via your website. I’d like to ask about renting the house.',msgHero:'Hello! I found you via your website. Which dates are available?',msgPrice:'Hello! I found you via your website. Is this date available: ',
+mHi:'Hello! I’d like to book the house.',mDate:'Check-in date',mDay:'Days',mGuests:'Guests',mChan:'Hot tub',mSum:'Website estimate',wdN:'weekday',weN:'weekend',dateAny:'please suggest free dates',dWd:'That’s a weekday — weekday price.',dWe:'That’s a weekend day — weekend price.'}
+};
+let L='ru';
+const S={day:'wd',g:4,chan:1,date:''};
+const fmt=n=>(L==='en'?n.toLocaleString('en-US'):n.toLocaleString('ru-RU').replace(/\s/g,' '))+' ₸';
+const fill=s=>s.replace('{pre}',fmt(P.predoplata)).replace('{chan}',fmt(P.chan)).replace('{gost}',fmt(P.gost));
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const qs=(s,r=document)=>r.querySelectorAll(s);
+function render(){
+  const d=T[L];
+  qs('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(d[k]==null)return;if(el.closest('[data-row]')&&el.dataset.f==='price'&&el.dataset.sheet)return;el.innerHTML=fill(d[k])});
+  qs('[data-i18n-alt]').forEach(el=>{const k=el.dataset.i18nAlt;if(d[k])el.alt=d[k]});
+  qs('.wa-link').forEach(a=>{let m=d[a.dataset.msg]||d.msgTop;if(a.dataset.msg==='msgPrice')m+=(S.date?fdate(S.date):d.dateAny);a.href=wa(m)});
+  calc();
+}
+function fdate(v){const [y,m,dd]=v.split('-');return dd+'.'+m+'.'+y}
+function calc(){
+  const d=T[L];
+  const base=S.day==='we'?P.vyhodnye:P.budni;
+  const extra=Math.max(0,S.g-6)*P.gost;
+  const chanOn=S.chan&&document.querySelector('[data-row-opt=chan]').style.display!=='none';
+  const ch=chanOn?P.chan:0;
+  const sum=base+extra+ch;
+  document.getElementById('sum').textContent=fmt(sum);
+  const rows=[[d.bBase,base]];if(extra)rows.push([d.bExtra+' ('+(S.g-6)+')',extra]);if(ch)rows.push([d.bChan,ch]);rows.push([d.bPre,P.predoplata]);
+  document.getElementById('bd').innerHTML=rows.map(r=>'<li><span>'+r[0]+'</span><span>'+fmt(r[1])+'</span></li>').join('');
+  document.getElementById('gn').textContent=S.g;
+  document.getElementById('gHint').textContent=S.g>=12?d.gMax:(S.g>6?d.gOver:'');
+  const m=[d.mHi,d.mDate+': '+(S.date?fdate(S.date):d.dateAny),d.mDay+': '+(S.day==='we'?d.weN:d.wdN),d.mGuests+': '+S.g,d.mChan+': '+(ch?d.yes:d.no),d.mSum+': '+fmt(sum).replace(/ /g,' ')].join('\n');
+  document.getElementById('msgPrev').textContent=m;
+  document.getElementById('pkBtn').href=wa(m);
+}
+function seg(id,key,cast){const box=document.getElementById(id);box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;qs('button',box).forEach(x=>x.setAttribute('aria-pressed',x===b));S[key]=cast?+b.dataset.v:b.dataset.v;calc()})}
+seg('segDay','day');seg('segChan','chan',true);
+document.getElementById('gm').onclick=()=>{S.g=Math.max(1,S.g-1);calc()};
+document.getElementById('gp').onclick=()=>{S.g=Math.min(12,S.g+1);calc()};
+const dt=document.getElementById('dt');
+dt.min=new Date().toISOString().slice(0,10);
+dt.addEventListener('change',()=>{S.date=dt.value;if(dt.value){const wd=new Date(dt.value+'T12:00').getDay();S.day=(wd===5||wd===6||wd===0)?'we':'wd';qs('#segDay button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===S.day));document.getElementById('dayHint').textContent=S.day==='we'?T[L].dWe:T[L].dWd}render()});
+qs('.langs button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.lang;document.documentElement.lang=L;qs('.langs button').forEach(x=>x.setAttribute('aria-pressed',x===b));try{localStorage.setItem('osb-lang',L)}catch(e){}render()}));
+try{const s=localStorage.getItem('osb-lang');if(s&&T[s]){L=s;document.documentElement.lang=s;qs('.langs button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.lang===s))}}catch(e){}
+render();
+/* lightbox */
+const lb=document.getElementById('lb');
+qs('.gal button').forEach(b=>b.addEventListener('click',()=>{let i=lb.querySelector('img');if(!i){i=document.createElement('img');lb.appendChild(i)}i.src=b.dataset.full;i.alt=b.querySelector('img').alt;lb.showModal()}));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('x'))lb.close()});
+/* reveal */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if('IntersectionObserver' in window&&!reduce){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});qs('.rv,.rv-img').forEach(el=>io.observe(el))}else qs('.rv,.rv-img').forEach(el=>el.classList.add('in'));
+/* magnetic buttons */
+if(!reduce&&matchMedia('(hover:hover)').matches)qs('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});b.addEventListener('mouseleave',()=>b.style.transform='')});
+/* sparks — искры от печи */
+(function(){if(reduce)return;const c=document.getElementById('sparks');const x=c.getContext('2d');let W,H,ps=[];const dpr=Math.min(2,devicePixelRatio||1);
+function rs(){const r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}rs();addEventListener('resize',rs);
+function add(){ps.push({x:W*(.25+Math.random()*.5),y:H+4,vx:(Math.random()-.5)*.35,vy:-(.5+Math.random()*1.1),r:.8+Math.random()*1.8,l:0,m:160+Math.random()*160})}
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+(function f(){requestAnimationFrame(f);if(!vis)return;if(ps.length<38&&Math.random()<.35)add();x.clearRect(0,0,W,H);
+ps=ps.filter(p=>p.l<p.m);for(const p of ps){p.l++;p.x+=p.vx+Math.sin(p.l/18)*.25;p.y+=p.vy;const a=1-p.l/p.m;x.beginPath();x.fillStyle='rgba(255,'+(170+Math.floor(60*a))+',90,'+(a*.9)+')';x.shadowColor='rgba(255,190,90,.9)';x.shadowBlur=8;x.arc(p.x,p.y,p.r*a+.3,0,7);x.fill()}})()})();
+/* таблица владельца: цены в калькуляторе и текстах */
+window.onSheet=rows=>{const map={};rows.forEach(r=>map[r.kod]=r);
+  ['budni','vyhodnye','chan','gost','predoplata'].forEach(k=>{const r=map[k];if(r){const n=parseInt(String(r.price||'').replace(/\D/g,''),10);if(n)P[k]=n}});
+  const dn=map.dnem;if(dn&&String(dn.price||'').trim())qs('[data-row=dnem] [data-f=price]').forEach(e=>{e.classList.remove('ask');e.dataset.sheet='1'});
+  render();
+  /* render перезаписал цены из словаря только у «уточняйте»; остальные — числа из P */
+  qs('[data-row]').forEach(el=>{const r=map[el.dataset.row];if(!r)return;const n=parseInt(String(r.price||'').replace(/\D/g,''),10);if(n)el.querySelectorAll('[data-f=price]').forEach(e=>{if(e.closest('[data-row]')===el){const ot=/^\s*от/i.test(r.price);e.textContent=ot?(L==='en'?'from '+fmt(n):L==='kk'?fmt(n)+'-ден':'от '+fmt(n)):fmt(n)}})});
+};
+</script>
+<script>
+/* ЦЕНЫ И УСЛУГИ ИЗ GOOGLE ТАБЛИЦЫ ВЛАДЕЛЬЦА (Verba, Z-584). Универсальный загрузчик.
+   Таблица: Раздел | Код (не менять) | Название | Цена | Цена 2 | Показывать (да/нет).
+   Разметка: контейнер строки  data-row="КОД"
+             внутри            data-f="name" / data-f="price" / data-f="price2"
+             пункты подбора    data-row-opt="КОД"  (прячутся вместе с карточкой)
+   Пустая ячейка — остаётся текст страницы. Таблица недоступна — остаётся страница как есть.
+   Особое (калькуляторы, цены в текстах) — window.onSheet(rows) на сайте. */
+(function(){
+var ID='1VZKEXsA8DivX2hZIvAPM8ajtojzzwangrK_UO-Jm-Tc';
+if(!ID||ID.indexOf('__')===0)return;
+function csv(t){var rows=[],r=[],f='',q=false;for(var i=0;i<t.length;i++){var c=t[i];
+  if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!='\r')f+=c}
+  if(f||r.length){r.push(f);rows.push(r)}return rows}
+function lang(){var l=(document.documentElement.lang||'ru').slice(0,2);return l==='en'?'en':'ru'}
+function money(v){v=String(v||'').trim();if(!v)return null;
+  var L=(document.documentElement.lang||'ru').slice(0,2);
+  var t=v.replace(/\d(?:[\d\s\u00a0]*\d)?/g,function(m){var n=parseInt(m.replace(/\D/g,''),10);
+    return L==='en'?n.toLocaleString('en-US'):n.toLocaleString('ru-RU').replace(/\s/g,' ')})
+   .replace(/\s*(₸|тг|тенге)?\s*$/i,'');
+  if(/₸|тг|тенге/i.test(v)||/\d\s*$/.test(v))t+=' ₸';
+  return t.replace(/^(от|до)\s+(.*)$/i,function(m,w,x){w=w.toLowerCase();
+    if(L==='en')return (w==='от'?'from ':'up to ')+x;
+    if(L==='kk')return x+(w==='от'?'-ден':'-ге дейін');
+    return w+' '+x})}
+var ROWS=null;
+/* поля только своей строки — вложенные data-row не задеваем */
+function own(el,f){return Array.prototype.filter.call(el.querySelectorAll('[data-f='+f+']'),function(n){return n.closest('[data-row]')===el})}
+function apply(){if(!ROWS)return;ROWS.forEach(function(x){
+  document.querySelectorAll('[data-row="'+x.kod+'"]').forEach(function(el){
+    el.style.display=x.on?'':'none';
+    if(x.name&&(document.documentElement.lang||'ru').slice(0,2)==='ru')own(el,'name').forEach(function(n){n.textContent=x.name});
+    var p=money(x.price),p2=money(x.price2);
+    if(p)own(el,'price').forEach(function(n){n.textContent=p});
+    if(p2)own(el,'price2').forEach(function(n){n.textContent=p2});});
+  document.querySelectorAll('[data-row-opt="'+x.kod+'"]').forEach(function(o){o.style.display=x.on?'':'none'});});
+  if(typeof window.onSheet==='function')try{window.onSheet(ROWS)}catch(e){}}
+fetch('https://docs.google.com/spreadsheets/d/'+ID+'/export?format=csv',{cache:'no-store'}) /* export, не gviz: gviz теряет «от 15000» среди чисел */
+ .then(function(r){return r.ok?r.text():Promise.reject()}).then(function(t){
+  ROWS=csv(t).slice(1).filter(function(r){return r[1]&&r[1].trim()}).map(function(r){return{
+    razdel:(r[0]||'').trim(),kod:r[1].trim().toLowerCase(),name:(r[2]||'').trim(),price:r[3],price2:r[4],
+    on:!/^\s*(нет|no|жоқ|0)\s*$/i.test(r[5]||'')}});
+  window.SHEET_ROWS=ROWS;apply();
+  /* после смены языка — применить снова */
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ }).catch(function(){});
+})();
+</script>
+
+</body>
+</html>
